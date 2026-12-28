@@ -1,25 +1,25 @@
 class Precedent < Formula
   desc "Checks that rules, decisions, RFCs, code and tests agree."
   homepage "https://github.com/dariye/precedent"
-  version "0.1.4"
+  version "0.1.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dariye/precedent/releases/download/v0.1.4/precedent-aarch64-apple-darwin.tar.xz"
-      sha256 "78647ec5460e653dfd5ba6e62e5ef6e07948bd98881af23bfa0acb7e702bd748"
+      url "https://github.com/dariye/precedent/releases/download/v0.1.5/precedent-aarch64-apple-darwin.tar.xz"
+      sha256 "a1e27486413a1786e6e2c9dafa042266a45a7a95c7fe0e5d303aa437516b9ded"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dariye/precedent/releases/download/v0.1.4/precedent-x86_64-apple-darwin.tar.xz"
-      sha256 "13e71cb2071ac9958610ea76dcd416232590b486f3ba16c1a608574637fd46bd"
+      url "https://github.com/dariye/precedent/releases/download/v0.1.5/precedent-x86_64-apple-darwin.tar.xz"
+      sha256 "0f6b836b4623f2b5d6e18354fb0a6f1caa1ca31536034c913b3e4bac1a865341"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dariye/precedent/releases/download/v0.1.4/precedent-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "c2294b280fe15c4b8f4c4dbaed45604a13439c32740c980eb23d62d5c36d2ef4"
+      url "https://github.com/dariye/precedent/releases/download/v0.1.5/precedent-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "d6ed787f2a7c2caf27b620e057efd926f0fbcdda49f2cddaf1b8d4e5c1959264"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dariye/precedent/releases/download/v0.1.4/precedent-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "1cceea853a04e7cad46828fc6b4d6d542cbd14e8b5353beeec250199e7612422"
+      url "https://github.com/dariye/precedent/releases/download/v0.1.5/precedent-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "9c73b23b655d0c186ea1417e3610e4e8fdb5499b1d425e0b758e00fb689c95d8"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
